@@ -24,11 +24,11 @@ To develop a model that can accurately predict heart disease based on patient da
 
 ## Machine Learning Algorithms Used
 
-- ✅ Logistic Regression
-- ✅ K-Nearest Neighbors (KNN)
-- ✅ Naive Bayes
-- ✅ Decision Tree
-- ✅ Random Forest
+-  Logistic Regression
+-  K-Nearest Neighbors (KNN)
+-  Naive Bayes
+-  Decision Tree
+-  Random Forest
 
 **Why multiple algorithms?**
 To compare model performance and choose the most accurate one. In this case, **Random Forest** performed best.
@@ -110,9 +110,9 @@ To compare model performance and choose the most accurate one. In this case, **R
 
 ##  Challenges Faced
 
-- ✅ Choosing the best model → Solved via algorithm comparison
-- ✅ Handling missing values → Used `dropna()`
-- ✅ Model input mismatch in Django → Resolved with input type conversion
+-  Choosing the best model → Solved via algorithm comparison
+-  Handling missing values → Used `dropna()`
+-  Model input mismatch in Django → Resolved with input type conversion
 
 ---
 
